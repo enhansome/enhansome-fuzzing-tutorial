@@ -287,7 +287,7 @@
                 "open_issues": 6,
                 "owner": "ChatAFLndss",
                 "repo": "ChatAFL",
-                "stars": 400,
+                "stars": 401,
                 "topics": [
                   "fuzzing",
                   "fuzzing-testing",
@@ -433,7 +433,7 @@
                 "open_issues": 75,
                 "owner": "googleprojectzero",
                 "repo": "fuzzilli",
-                "stars": 2398,
+                "stars": 2401,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -768,7 +768,7 @@
                 "open_issues": 0,
                 "owner": "vul337",
                 "repo": "IDFuzz",
-                "stars": 94,
+                "stars": 95,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -789,7 +789,7 @@
                 "open_issues": 0,
                 "owner": "vul337",
                 "repo": "IDFuzz",
-                "stars": 94,
+                "stars": 95,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1564,7 +1564,7 @@
                 "open_issues": 40,
                 "owner": "tls-attacker",
                 "repo": "TLS-Attacker",
-                "stars": 883,
+                "stars": 885,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2898,7 +2898,7 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T15:36:45Z",
-                "open_issues": 140,
+                "open_issues": 141,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
                 "stars": 2695,
@@ -3150,7 +3150,7 @@
                 "open_issues": 170,
                 "owner": "googleprojectzero",
                 "repo": "winafl",
-                "stars": 2629,
+                "stars": 2630,
                 "topics": [
                   "afl",
                   "fuzzing",
@@ -3681,7 +3681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:14:42.384Z",
+    "last_updated": "2026-11-28T23:27:38.023Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily. ",
