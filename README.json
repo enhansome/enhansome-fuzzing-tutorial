@@ -433,7 +433,7 @@
                 "open_issues": 75,
                 "owner": "googleprojectzero",
                 "repo": "fuzzilli",
-                "stars": 2401,
+                "stars": 2402,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1821,7 +1821,7 @@
                 "id": 412007186,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T16:45:15Z",
+                "last_commit": "2026-11-29T21:52:09Z",
                 "open_issues": 140,
                 "owner": "tlspuffin",
                 "repo": "tlspuffin",
@@ -2898,10 +2898,10 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T15:36:45Z",
-                "open_issues": 141,
+                "open_issues": 143,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2695,
+                "stars": 2696,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -3091,7 +3091,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:39:29Z",
-                "open_issues": 658,
+                "open_issues": 659,
                 "owner": "google",
                 "repo": "syzkaller",
                 "stars": 6425,
@@ -3125,7 +3125,7 @@
                 "open_issues": 32,
                 "owner": "google",
                 "repo": "honggfuzz",
-                "stars": 3417,
+                "stars": 3418,
                 "topics": [
                   "c",
                   "fuzzing",
@@ -3196,7 +3196,7 @@
                 "open_issues": 0,
                 "owner": "hfiref0x",
                 "repo": "NtCall64",
-                "stars": 645,
+                "stars": 646,
                 "topics": [
                   "brute-force-attacks",
                   "c",
@@ -3681,7 +3681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:27:38.023Z",
+    "last_updated": "2026-11-29T23:47:30.002Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily. ",
