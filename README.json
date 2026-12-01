@@ -21,7 +21,7 @@
                 "open_issues": 3,
                 "owner": "vul337",
                 "repo": "FirmAgent",
-                "stars": 98,
+                "stars": 99,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -287,7 +287,7 @@
                 "open_issues": 6,
                 "owner": "ChatAFLndss",
                 "repo": "ChatAFL",
-                "stars": 401,
+                "stars": 402,
                 "topics": [
                   "fuzzing",
                   "fuzzing-testing",
@@ -429,11 +429,11 @@
                 "id": 176764231,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T14:48:39Z",
+                "last_commit": "2026-11-30T09:08:20Z",
                 "open_issues": 75,
                 "owner": "googleprojectzero",
                 "repo": "fuzzilli",
-                "stars": 2402,
+                "stars": 2401,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1732,8 +1732,8 @@
                 "id": 333867901,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T02:59:41Z",
-                "open_issues": 55,
+                "last_commit": "2026-11-30T06:05:46Z",
+                "open_issues": 56,
                 "owner": "CodeIntelligenceTesting",
                 "repo": "jazzer",
                 "stars": 1276,
@@ -1821,7 +1821,7 @@
                 "id": 412007186,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T21:52:09Z",
+                "last_commit": "2026-11-30T15:27:30Z",
                 "open_issues": 140,
                 "owner": "tlspuffin",
                 "repo": "tlspuffin",
@@ -2080,7 +2080,7 @@
                 "open_issues": 1,
                 "owner": "R-Fuzz",
                 "repo": "jigsaw",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2183,7 +2183,7 @@
                 "open_issues": 2,
                 "owner": "compsec-snu",
                 "repo": "difuzz-rtl",
-                "stars": 103,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2268,7 +2268,7 @@
                 "open_issues": 41,
                 "owner": "AngoraFuzzer",
                 "repo": "Angora",
-                "stars": 957,
+                "stars": 958,
                 "topics": [
                   "afl",
                   "data-flow-analysis",
@@ -2898,10 +2898,10 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T15:36:45Z",
-                "open_issues": 143,
+                "open_issues": 144,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2696,
+                "stars": 2697,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -3090,11 +3090,11 @@
                 "id": 44087204,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T18:39:29Z",
-                "open_issues": 659,
+                "last_commit": "2026-12-01T01:04:41Z",
+                "open_issues": 669,
                 "owner": "google",
                 "repo": "syzkaller",
-                "stars": 6425,
+                "stars": 6424,
                 "topics": [
                   "fuzz-testing",
                   "fuzzer",
@@ -3125,7 +3125,7 @@
                 "open_issues": 32,
                 "owner": "google",
                 "repo": "honggfuzz",
-                "stars": 3418,
+                "stars": 3417,
                 "topics": [
                   "c",
                   "fuzzing",
@@ -3171,7 +3171,7 @@
                 "id": 6600033,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-20T21:07:04Z",
+                "last_commit": "2026-11-30T03:16:40Z",
                 "open_issues": 1,
                 "owner": "kernelslacker",
                 "repo": "trinity",
@@ -3196,7 +3196,7 @@
                 "open_issues": 0,
                 "owner": "hfiref0x",
                 "repo": "NtCall64",
-                "stars": 646,
+                "stars": 645,
                 "topics": [
                   "brute-force-attacks",
                   "c",
@@ -3370,7 +3370,7 @@
                 "open_issues": 3,
                 "owner": "googleprojectzero",
                 "repo": "domato",
-                "stars": 1786,
+                "stars": 1787,
                 "topics": [
                   "dom",
                   "fuzzing",
@@ -3681,7 +3681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:47:30.002Z",
+    "last_updated": "2026-12-01T08:23:56.833Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily. ",
