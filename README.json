@@ -21,7 +21,7 @@
                 "open_issues": 3,
                 "owner": "vul337",
                 "repo": "FirmAgent",
-                "stars": 99,
+                "stars": 100,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -429,11 +429,11 @@
                 "id": 176764231,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T09:08:20Z",
-                "open_issues": 75,
+                "last_commit": "2026-12-02T12:48:38Z",
+                "open_issues": 74,
                 "owner": "googleprojectzero",
                 "repo": "fuzzilli",
-                "stars": 2401,
+                "stars": 2403,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -807,7 +807,7 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-03-20T03:24:29Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "SysSec-KAIST",
                 "repo": "LLFuzz",
                 "stars": 62,
@@ -1564,7 +1564,7 @@
                 "open_issues": 40,
                 "owner": "tls-attacker",
                 "repo": "TLS-Attacker",
-                "stars": 885,
+                "stars": 886,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1732,8 +1732,8 @@
                 "id": 333867901,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T06:05:46Z",
-                "open_issues": 56,
+                "last_commit": "2026-12-02T11:11:04Z",
+                "open_issues": 58,
                 "owner": "CodeIntelligenceTesting",
                 "repo": "jazzer",
                 "stars": 1276,
@@ -1821,7 +1821,7 @@
                 "id": 412007186,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T15:27:30Z",
+                "last_commit": "2026-12-01T14:37:57Z",
                 "open_issues": 140,
                 "owner": "tlspuffin",
                 "repo": "tlspuffin",
@@ -2007,7 +2007,7 @@
                 "open_issues": 1,
                 "owner": "casys-kaist",
                 "repo": "segfuzz",
-                "stars": 32,
+                "stars": 31,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2183,7 +2183,7 @@
                 "open_issues": 2,
                 "owner": "compsec-snu",
                 "repo": "difuzz-rtl",
-                "stars": 102,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2901,7 +2901,7 @@
                 "open_issues": 144,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2697,
+                "stars": 2698,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -3090,11 +3090,11 @@
                 "id": 44087204,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T01:04:41Z",
-                "open_issues": 669,
+                "last_commit": "2026-12-01T12:21:00Z",
+                "open_issues": 666,
                 "owner": "google",
                 "repo": "syzkaller",
-                "stars": 6424,
+                "stars": 6423,
                 "topics": [
                   "fuzz-testing",
                   "fuzzer",
@@ -3150,7 +3150,7 @@
                 "open_issues": 170,
                 "owner": "googleprojectzero",
                 "repo": "winafl",
-                "stars": 2630,
+                "stars": 2629,
                 "topics": [
                   "afl",
                   "fuzzing",
@@ -3175,7 +3175,7 @@
                 "open_issues": 1,
                 "owner": "kernelslacker",
                 "repo": "trinity",
-                "stars": 909,
+                "stars": 910,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3370,7 +3370,7 @@
                 "open_issues": 3,
                 "owner": "googleprojectzero",
                 "repo": "domato",
-                "stars": 1787,
+                "stars": 1788,
                 "topics": [
                   "dom",
                   "fuzzing",
@@ -3681,7 +3681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:23:56.833Z",
+    "last_updated": "2026-12-02T14:56:56.436Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily. ",
