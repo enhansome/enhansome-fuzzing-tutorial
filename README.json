@@ -21,7 +21,7 @@
                 "open_issues": 3,
                 "owner": "vul337",
                 "repo": "FirmAgent",
-                "stars": 100,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -126,7 +126,7 @@
                 "open_issues": 0,
                 "owner": "yangting111",
                 "repo": "BSFuzz",
-                "stars": 6,
+                "stars": 7,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -238,7 +238,7 @@
                 "open_issues": 0,
                 "owner": "zouyonghao",
                 "repo": "DistFuzz",
-                "stars": 13,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -287,7 +287,7 @@
                 "open_issues": 6,
                 "owner": "ChatAFLndss",
                 "repo": "ChatAFL",
-                "stars": 402,
+                "stars": 403,
                 "topics": [
                   "fuzzing",
                   "fuzzing-testing",
@@ -429,11 +429,11 @@
                 "id": 176764231,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T12:48:38Z",
-                "open_issues": 74,
+                "last_commit": "2026-12-14T11:30:51Z",
+                "open_issues": 76,
                 "owner": "googleprojectzero",
                 "repo": "fuzzilli",
-                "stars": 2403,
+                "stars": 2420,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -553,7 +553,7 @@
                 "open_issues": 20,
                 "owner": "FirmWire",
                 "repo": "FirmWire",
-                "stars": 898,
+                "stars": 900,
                 "topics": [
                   "baseband",
                   "emulation",
@@ -589,7 +589,7 @@
                 "open_issues": 15,
                 "owner": "sslab-gatech",
                 "repo": "winnie",
-                "stars": 575,
+                "stars": 574,
                 "topics": [
                   "afl-fuzz",
                   "fuzzing",
@@ -664,7 +664,7 @@
                 "open_issues": 1,
                 "owner": "TortoiseFuzz",
                 "repo": "TortoiseFuzz",
-                "stars": 91,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -694,11 +694,11 @@
                 "id": 1118127710,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-08T05:19:17Z",
+                "last_commit": "2026-12-16T10:01:19Z",
                 "open_issues": 0,
                 "owner": "FirmReBugger",
                 "repo": "FirmReBugger",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-11-18T00:43:15.921Z"
@@ -747,7 +747,7 @@
                 "open_issues": 0,
                 "owner": "iromise",
                 "repo": "fans",
-                "stars": 267,
+                "stars": 268,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -810,7 +810,7 @@
                 "open_issues": 1,
                 "owner": "SysSec-KAIST",
                 "repo": "LLFuzz",
-                "stars": 62,
+                "stars": 63,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -894,7 +894,7 @@
                 "open_issues": 0,
                 "owner": "zoolab-org",
                 "repo": "blueman.artifact",
-                "stars": 8,
+                "stars": 7,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1314,7 +1314,7 @@
                 "open_issues": 66,
                 "owner": "google",
                 "repo": "AFL",
-                "stars": 4205,
+                "stars": 4202,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1335,7 +1335,7 @@
                 "open_issues": 32,
                 "owner": "Matheus-Garbelini",
                 "repo": "braktooth_esp32_bluetooth_classic_attacks",
-                "stars": 598,
+                "stars": 602,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1382,7 +1382,7 @@
                 "open_issues": 2,
                 "owner": "vul337",
                 "repo": "StateFuzz",
-                "stars": 102,
+                "stars": 103,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1536,7 +1536,7 @@
                 "open_issues": 4,
                 "owner": "eurecom-s3",
                 "repo": "invscov",
-                "stars": 93,
+                "stars": 94,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1561,10 +1561,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-09T17:32:32Z",
-                "open_issues": 40,
+                "open_issues": 42,
                 "owner": "tls-attacker",
                 "repo": "TLS-Attacker",
-                "stars": 886,
+                "stars": 888,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1627,7 +1627,7 @@
                 "open_issues": 0,
                 "owner": "iromise",
                 "repo": "fans",
-                "stars": 267,
+                "stars": 268,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -1676,7 +1676,7 @@
                 "open_issues": 8,
                 "owner": "sslab-gatech",
                 "repo": "qsym",
-                "stars": 654,
+                "stars": 655,
                 "topics": [
                   "binary",
                   "concolic-execution",
@@ -1732,11 +1732,11 @@
                 "id": 333867901,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T11:11:04Z",
-                "open_issues": 58,
+                "last_commit": "2026-12-10T22:45:15Z",
+                "open_issues": 64,
                 "owner": "CodeIntelligenceTesting",
                 "repo": "jazzer",
-                "stars": 1276,
+                "stars": 1288,
                 "topics": [
                   "clojure",
                   "fuzzer",
@@ -1821,8 +1821,8 @@
                 "id": 412007186,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T14:37:57Z",
-                "open_issues": 140,
+                "last_commit": "2026-12-23T01:06:16Z",
+                "open_issues": 163,
                 "owner": "tlspuffin",
                 "repo": "tlspuffin",
                 "stars": 162,
@@ -1944,7 +1944,7 @@
                 "open_issues": 6,
                 "owner": "sefcom",
                 "repo": "Witcher",
-                "stars": 108,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2183,7 +2183,7 @@
                 "open_issues": 2,
                 "owner": "compsec-snu",
                 "repo": "difuzz-rtl",
-                "stars": 101,
+                "stars": 103,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2232,7 +2232,7 @@
                 "open_issues": 33,
                 "owner": "HexHive",
                 "repo": "retrowrite",
-                "stars": 755,
+                "stars": 756,
                 "topics": [
                   "aarch64",
                   "assembly",
@@ -2268,7 +2268,7 @@
                 "open_issues": 41,
                 "owner": "AngoraFuzzer",
                 "repo": "Angora",
-                "stars": 958,
+                "stars": 959,
                 "topics": [
                   "afl",
                   "data-flow-analysis",
@@ -2356,8 +2356,8 @@
                 "id": 188483539,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2019-12-23T20:16:22Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-22T00:37:28Z",
+                "open_issues": 7,
                 "owner": "sslab-gatech",
                 "repo": "janus",
                 "stars": 239,
@@ -2444,7 +2444,7 @@
                 "open_issues": 0,
                 "owner": "S2-Lab",
                 "repo": "AHA-fuzz",
-                "stars": 18,
+                "stars": 19,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2545,7 +2545,7 @@
                 "open_issues": 2,
                 "owner": "NASP-THU",
                 "repo": "ProphetFuzz",
-                "stars": 101,
+                "stars": 102,
                 "topics": [
                   "fuzzing"
                 ]
@@ -2568,7 +2568,7 @@
                 "open_issues": 16,
                 "owner": "wgslfuzz",
                 "repo": "darthshader",
-                "stars": 75,
+                "stars": 76,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -2761,10 +2761,10 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-06-05T04:55:26Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "FuzzAnything",
                 "repo": "Hopper",
-                "stars": 277,
+                "stars": 281,
                 "topics": [
                   "afl",
                   "api-testing",
@@ -2798,7 +2798,7 @@
                 "open_issues": 6,
                 "owner": "fdu-sec",
                 "repo": "NestFuzz",
-                "stars": 167,
+                "stars": 166,
                 "topics": [
                   "fuzzing",
                   "structure-aware-fuzzing",
@@ -2823,7 +2823,7 @@
                 "open_issues": 4,
                 "owner": "dsfuzz",
                 "repo": "mallory",
-                "stars": 60,
+                "stars": 61,
                 "topics": [
                   "distributed-system-fuzzing",
                   "distributed-system-testing",
@@ -2897,11 +2897,11 @@
                 "id": 306484908,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T15:36:45Z",
-                "open_issues": 144,
+                "last_commit": "2027-01-01T12:48:15Z",
+                "open_issues": 127,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2698,
+                "stars": 2717,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -2933,7 +2933,7 @@
                 "open_issues": 15,
                 "owner": "sslab-gatech",
                 "repo": "winnie",
-                "stars": 575,
+                "stars": 574,
                 "topics": [
                   "afl-fuzz",
                   "fuzzing",
@@ -3066,7 +3066,7 @@
                 "open_issues": 14,
                 "owner": "samhocevar",
                 "repo": "zzuf",
-                "stars": 448,
+                "stars": 451,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3090,11 +3090,11 @@
                 "id": 44087204,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T12:21:00Z",
-                "open_issues": 666,
+                "last_commit": "2027-01-01T01:04:50Z",
+                "open_issues": 691,
                 "owner": "google",
                 "repo": "syzkaller",
-                "stars": 6423,
+                "stars": 6467,
                 "topics": [
                   "fuzz-testing",
                   "fuzzer",
@@ -3122,10 +3122,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-25T16:46:26Z",
-                "open_issues": 32,
+                "open_issues": 33,
                 "owner": "google",
                 "repo": "honggfuzz",
-                "stars": 3417,
+                "stars": 3424,
                 "topics": [
                   "c",
                   "fuzzing",
@@ -3150,7 +3150,7 @@
                 "open_issues": 170,
                 "owner": "googleprojectzero",
                 "repo": "winafl",
-                "stars": 2629,
+                "stars": 2640,
                 "topics": [
                   "afl",
                   "fuzzing",
@@ -3171,11 +3171,11 @@
                 "id": 6600033,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T03:16:40Z",
+                "last_commit": "2026-12-25T20:49:19Z",
                 "open_issues": 1,
                 "owner": "kernelslacker",
                 "repo": "trinity",
-                "stars": 910,
+                "stars": 909,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3196,7 +3196,7 @@
                 "open_issues": 0,
                 "owner": "hfiref0x",
                 "repo": "NtCall64",
-                "stars": 645,
+                "stars": 647,
                 "topics": [
                   "brute-force-attacks",
                   "c",
@@ -3250,7 +3250,7 @@
                 "open_issues": 10,
                 "owner": "andreafioraldi",
                 "repo": "frida-fuzzer",
-                "stars": 577,
+                "stars": 576,
                 "topics": [
                   "afl",
                   "api",
@@ -3318,7 +3318,7 @@
                 "open_issues": 7,
                 "owner": "bitblaze-fuzzball",
                 "repo": "fuzzball",
-                "stars": 216,
+                "stars": 218,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3370,7 +3370,7 @@
                 "open_issues": 3,
                 "owner": "googleprojectzero",
                 "repo": "domato",
-                "stars": 1788,
+                "stars": 1794,
                 "topics": [
                   "dom",
                   "fuzzing",
@@ -3416,7 +3416,7 @@
                 "open_issues": 13,
                 "owner": "nccgroup",
                 "repo": "fuzzowski",
-                "stars": 793,
+                "stars": 795,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3437,7 +3437,7 @@
                 "open_issues": 4,
                 "owner": "MozillaSecurity",
                 "repo": "peach",
-                "stars": 419,
+                "stars": 418,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3458,7 +3458,7 @@
                 "open_issues": 2,
                 "owner": "Fuzzapi",
                 "repo": "API-fuzzer",
-                "stars": 409,
+                "stars": 408,
                 "topics": [
                   "gem",
                   "ruby",
@@ -3493,7 +3493,7 @@
                 "open_issues": 45,
                 "owner": "zyw-200",
                 "repo": "FirmAFL",
-                "stars": 463,
+                "stars": 462,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3645,7 +3645,7 @@
                 "open_issues": 2,
                 "owner": "BUseclab",
                 "repo": "FirmSolo",
-                "stars": 22,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:32:57.477Z"
@@ -3681,7 +3681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:56:56.436Z",
+    "last_updated": "2027-01-01T23:26:52.508Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily. ",
@@ -3693,7 +3693,7 @@
       "open_issues": 0,
       "owner": "secnotes",
       "repo": "fuzzing-tutorial",
-      "stars": 406,
+      "stars": 408,
       "topics": [
         "awesome",
         "awesome-list",
